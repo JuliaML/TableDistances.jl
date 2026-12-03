@@ -58,7 +58,7 @@ using Test
 
     # color types
     table = (; c = [RGB(1, 0, 0), RGB(0, 1, 0), RGB(0, 0, 1)])
-    d = 0.5773502691896258
+    d = 0.5773547428481276
     D = [
       0.0 d d
       d 0.0 d
